@@ -1,1 +1,112 @@
+<p align="center">
+  <img src="./assets/header.svg" alt="adilzhandev" width="100%">
+</p>
 
+<p align="center">
+  <a href="https://github.com/adilzhandev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Java+Backend+Developer+in+progress;Design+patterns+%E2%80%A2+Algorithms+%E2%80%A2+Clean+code;Building+things+to+learn+them" alt="Typing intro">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/adilzhandev?label=followers&style=flat-square&color=2563EB" alt="Followers">
+  <img src="https://komarev.com/ghpvc/?username=adilzhandev&style=flat-square&color=2563EB&label=profile+views" alt="Profile views">
+</p>
+
+## 👋 About me
+
+I'm **Adilzhan**, a Software Engineering student at **Astana IT University** aiming to become a **Java backend developer**.
+I learn by building: every course assignment becomes a small, tested, documented project — and some side projects grow into real products.
+
+- 🔭 Working on Java, OOP, design patterns, algorithms and data structures
+- 🌱 Learning Spring Boot, PostgreSQL, REST APIs and Docker
+- 🧪 I like reproducible benchmarks, honest tests and clear READMEs
+- 💡 Open to internships and junior Java roles
+
+## 🛠 Tech stack
+
+**Main**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+
+**Also worked with**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
+**Learning next**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-555555?style=flat-square)
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| 🏫 [**School Management System**](https://github.com/adilzhandev/school-management-system) | Team project: six design patterns working together in one console app | Java 17 · no dependencies |
+| 🕸 [**Graph Algorithms**](https://github.com/adilzhandev/AITU-DAA-A3) | Kruskal, Prim, Kosaraju, Tarjan, Kahn and DAG shortest paths with benchmarks and CI | Java · Maven · JUnit · Python |
+| 🌳 [**Visitor Pattern File System**](https://github.com/adilzhandev/visitor-pattern-filesystem) | In-memory file system where every operation is a Visitor, pure double dispatch | Java · Maven · JUnit |
+| 🧱 [**Data Structures from Scratch**](https://github.com/adilzhandev/AITU-DAA-A2) | DynamicArray, LinkedList and MinHeap with operation counters and benchmarks | Java · Maven · JUnit |
+| 🏔 [**Discover Kazakhstan**](https://github.com/adilzhandev/AITU-WT-A3) · [live](https://adilzhandev.github.io/AITU-WT-A3/) | Responsive travel agency website | HTML · CSS · Bootstrap |
+
+<details>
+<summary><b>📚 All course projects</b></summary>
+
+**Software Design Patterns** —
+[Builder](https://github.com/adilzhandev/AITU-SDP-A1-Builder) ·
+[Factory](https://github.com/adilzhandev/AITU-SDP-A2-Factory) ·
+[Bridge](https://github.com/adilzhandev/AITU-SDP-A3-Bridge) ·
+[Facade](https://github.com/adilzhandev/AITU-SDP-A4-Facade) ·
+[Strategy](https://github.com/adilzhandev/AITU-SDP-A5-Strategy) ·
+[Visitor](https://github.com/adilzhandev/visitor-pattern-filesystem) ·
+[Final project](https://github.com/adilzhandev/school-management-system)
+
+**Design and Analysis of Algorithms** —
+[Divide & Conquer](https://github.com/adilzhandev/AITU-DAA-A1) ·
+[Data Structures](https://github.com/adilzhandev/AITU-DAA-A2) ·
+[Graph Algorithms](https://github.com/adilzhandev/AITU-DAA-A3) ·
+[DP & String Search](https://github.com/adilzhandev/AITU-DAA-A4)
+
+**Web Technologies** —
+[HTML & CSS](https://adilzhandev.github.io/AITU-WT-A1/) ·
+[Flexbox & Grid](https://adilzhandev.github.io/AITU-WT-A2/) ·
+[Travel Website](https://adilzhandev.github.io/AITU-WT-A3/) ·
+[Forms](https://adilzhandev.github.io/AITU-WT-A4/) ·
+[JavaScript](https://adilzhandev.github.io/AITU-WT-A5/) ·
+[jQuery](https://adilzhandev.github.io/AITU-WT-A6/)
+
+</details>
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adilzhandev&bg_color=00000000&color=2563EB&line=2563EB&point=111827&area=true&hide_border=true" alt="Contribution graph" width="100%">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adilzhandev/adilzhandev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adilzhandev/adilzhandev/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/adilzhandev/adilzhandev/output/github-snake.svg" />
+</picture>
+
+---
+
+<p align="center">
+  <a href="https://github.com/adilzhandev?tab=repositories">📂 View all repositories</a>
+</p>
