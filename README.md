@@ -4,11 +4,13 @@
 
 <p align="center">
   <a href="https://github.com/adilzhandev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Java+Backend+Developer+in+progress;Design+patterns+%E2%80%A2+Algorithms+%E2%80%A2+Clean+code;Building+things+to+learn+them" alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Adilzhan+%F0%9F%91%8B;Java+Backend+Developer+in+progress;while+%28alive%29+%7B+learn%28%29%3B+build%28%29%3B+%7D;Open+to+internships+%26+junior+roles" alt="Typing intro">
   </a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/status-open%20to%20work-2EA043?style=flat-square" alt="Open to work">
+  <img src="https://img.shields.io/badge/Astana%20IT%20University-Software%20Engineering-2563EB?style=flat-square" alt="Astana IT University">
   <img src="https://komarev.com/ghpvc/?username=adilzhandev&style=flat-square&color=2563EB&label=profile+views" alt="Profile views">
 </p>
 
