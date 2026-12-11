@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/adilzhandev?label=followers&style=flat-square&color=2563EB" alt="Followers">
   <img src="https://komarev.com/ghpvc/?username=adilzhandev&style=flat-square&color=2563EB&label=profile+views" alt="Profile views">
 </p>
 
