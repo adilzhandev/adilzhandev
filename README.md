@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/adilzhandev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Adilzhan+%F0%9F%91%8B;Java+Backend+Developer+in+progress;while+%28alive%29+%7B+learn%28%29%CD%BE+build%28%29%CD%BE+%7D;Open+to+internships+%26+junior+roles" alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2DA44E&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Adilzhan+%F0%9F%91%8B;Java+Backend+Developer+in+progress;while+%28alive%29+%7B+learn%28%29%CD%BE+build%28%29%CD%BE+%7D;Open+to+internships+%26+junior+roles" alt="Typing intro">
   </a>
 </p>
 
