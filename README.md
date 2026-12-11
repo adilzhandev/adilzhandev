@@ -59,36 +59,36 @@ I learn by building: every course assignment becomes a small, tested, documented
 | Project | What it is | Stack |
 | --- | --- | --- |
 | 🏫 [**School Management System**](https://github.com/adilzhandev/school-management-system) | Team project: six design patterns working together in one console app | Java 17 · no dependencies |
-| 🕸 [**Graph Algorithms**](https://github.com/adilzhandev/AITU-DAA-A3) | Kruskal, Prim, Kosaraju, Tarjan, Kahn and DAG shortest paths with benchmarks and CI | Java · Maven · JUnit · Python |
+| 🕸 [**Graph Algorithms**](https://github.com/adilzhandev/graph-algorithms-benchmark) | Kruskal, Prim, Kosaraju, Tarjan, Kahn and DAG shortest paths with benchmarks and CI | Java · Maven · JUnit · Python |
 | 🌳 [**Visitor Pattern File System**](https://github.com/adilzhandev/visitor-pattern-filesystem) | In-memory file system where every operation is a Visitor, pure double dispatch | Java · Maven · JUnit |
-| 🧱 [**Data Structures from Scratch**](https://github.com/adilzhandev/AITU-DAA-A2) | DynamicArray, LinkedList and MinHeap with operation counters and benchmarks | Java · Maven · JUnit |
-| 🏔 [**Discover Kazakhstan**](https://github.com/adilzhandev/AITU-WT-A3) · [live](https://adilzhandev.github.io/AITU-WT-A3/) | Responsive travel agency website | HTML · CSS · Bootstrap |
+| 🧱 [**Data Structures from Scratch**](https://github.com/adilzhandev/data-structures-from-scratch) | DynamicArray, LinkedList and MinHeap with operation counters and benchmarks | Java · Maven · JUnit |
+| 🏔 [**Discover Kazakhstan**](https://github.com/adilzhandev/discover-kazakhstan-) · [live](https://adilzhandev.github.io/discover-kazakhstan-/) | Responsive travel agency website | HTML · CSS · Bootstrap |
 
 <details>
 <summary><b>📚 All course projects</b></summary>
 
 **Software Design Patterns** —
-[Builder](https://github.com/adilzhandev/AITU-SDP-A1-Builder) ·
-[Factory](https://github.com/adilzhandev/AITU-SDP-A2-Factory) ·
-[Bridge](https://github.com/adilzhandev/AITU-SDP-A3-Bridge) ·
-[Facade](https://github.com/adilzhandev/AITU-SDP-A4-Facade) ·
-[Strategy](https://github.com/adilzhandev/AITU-SDP-A5-Strategy) ·
+[Builder](https://github.com/adilzhandev/builder-pattern-pc-configurator-) ·
+[Factory](https://github.com/adilzhandev/factory-pattern-logistics) ·
+[Bridge](https://github.com/adilzhandev/bridge-pattern-shapes-renderers) ·
+[Facade](https://github.com/adilzhandev/facade-pattern-order-processing) ·
+[Strategy](https://github.com/adilzhandev/strategy-pattern-navigation) ·
 [Visitor](https://github.com/adilzhandev/visitor-pattern-filesystem) ·
 [Final project](https://github.com/adilzhandev/school-management-system)
 
 **Design and Analysis of Algorithms** —
-[Divide & Conquer](https://github.com/adilzhandev/AITU-DAA-A1) ·
-[Data Structures](https://github.com/adilzhandev/AITU-DAA-A2) ·
-[Graph Algorithms](https://github.com/adilzhandev/AITU-DAA-A3) ·
-[DP & String Search](https://github.com/adilzhandev/AITU-DAA-A4)
+[Divide & Conquer](https://github.com/adilzhandev/divide-and-conquer-algorithms) ·
+[Data Structures](https://github.com/adilzhandev/data-structures-from-scratch) ·
+[Graph Algorithms](https://github.com/adilzhandev/graph-algorithms-benchmark) ·
+[DP & String Search](https://github.com/adilzhandev/edit-distance-kmp)
 
 **Web Technologies** —
-[HTML & CSS](https://adilzhandev.github.io/AITU-WT-A1/) ·
-[Flexbox & Grid](https://adilzhandev.github.io/AITU-WT-A2/) ·
-[Travel Website](https://adilzhandev.github.io/AITU-WT-A3/) ·
-[Forms](https://adilzhandev.github.io/AITU-WT-A4/) ·
-[JavaScript](https://adilzhandev.github.io/AITU-WT-A5/) ·
-[jQuery](https://adilzhandev.github.io/AITU-WT-A6/)
+[HTML & CSS](https://adilzhandev.github.io/html-css-basics/) ·
+[Flexbox & Grid](https://adilzhandev.github.io/flexbox-grid-portfolio/) ·
+[Travel Website](https://adilzhandev.github.io/discover-kazakhstan-/) ·
+[Forms](https://adilzhandev.github.io/form-validation/) ·
+[JavaScript](https://adilzhandev.github.io/javascript-dom-basics/) ·
+[jQuery](https://adilzhandev.github.io/jquery-animations/)
 
 </details>
 
