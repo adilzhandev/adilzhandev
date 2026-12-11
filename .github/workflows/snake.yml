@@ -2,8 +2,8 @@ name: Generate snake animation
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # every day at midnight (UTC)
-  workflow_dispatch:       # manual run button
+    - cron: "0 0 * * *"   # каждый день в полночь (UTC)
+  workflow_dispatch:       # кнопка ручного запуска
   push:
     branches:
       - main
