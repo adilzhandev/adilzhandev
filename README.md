@@ -96,10 +96,6 @@ I learn by building: every course assignment becomes a small, tested, documented
 
 ## 📊 GitHub activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adilzhandev&bg_color=00000000&color=2563EB&line=2563EB&point=111827&area=true&hide_border=true" alt="Contribution graph" width="100%">
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adilzhandev/adilzhandev/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adilzhandev/adilzhandev/output/github-snake.svg" />
