@@ -20,7 +20,7 @@ I'm **Adilzhan**, a Software Engineering student at **Astana IT University** aim
 I learn by building: every course assignment becomes a small, tested, documented project — and some side projects grow into real products.
 
 - 🔭 Working on Java, OOP, design patterns, algorithms and data structures
-- 🌱 Building REST APIs with Spring Boot, PostgreSQL and MongoDB
+- 🌱 Learning to build REST APIs with Spring Boot, PostgreSQL and MongoDB
 - 🧪 I like reproducible benchmarks, honest tests and clear READMEs
 - 💡 Open to internships and junior Java roles
 
