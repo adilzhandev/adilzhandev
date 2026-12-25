@@ -63,7 +63,7 @@ I learn by building: every course assignment becomes a small, tested, documented
 
 ## 🎓 Training
 
-- **AI-Powered Quality Engineer Training, a1qa** (2026): completed all 3 stages, 90% on the final test
+- **AI-Powered Quality Engineer Training, a1qa** (Oct – Dec 2026): completed all 3 stages, found 95% of the bugs in the test application, including every Critical and Major one, and scored 90% on the Stage 1 final test
 
 ## 🚀 Featured projects
 
