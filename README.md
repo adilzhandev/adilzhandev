@@ -11,13 +11,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/status-open%20to%20work-2EA043?style=flat-square" alt="Open to work">
   <img src="https://img.shields.io/badge/Astana%20IT%20University-Software%20Engineering-2563EB?style=flat-square" alt="Astana IT University">
-  <img src="https://komarev.com/ghpvc/?username=adilzhandev&style=flat-square&color=2563EB&label=profile+views" alt="Profile views">
 </p>
 
 ## 👋 About me
 
 I'm **Adilzhan**, a Software Engineering student at **Astana IT University** aiming to become a **Java backend developer**.
-I learn by building: every course assignment becomes a small, tested, documented project — and some side projects grow into real products.
+I learn by building: every course assignment becomes a small, tested, documented project.
 
 - 🔭 Working on Java, OOP, design patterns, algorithms and data structures
 - 🌱 Learning to build REST APIs with Spring Boot, PostgreSQL and MongoDB
@@ -31,7 +30,6 @@ I learn by building: every course assignment becomes a small, tested, documented
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -39,6 +37,10 @@ I learn by building: every course assignment becomes a small, tested, documented
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+
+**Currently learning**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 **Also worked with**
 
@@ -58,6 +60,10 @@ I learn by building: every course assignment becomes a small, tested, documented
 **Languages**
 
 ![English](https://img.shields.io/badge/English-B2-1F6FEB?style=for-the-badge&logo=googletranslate&logoColor=white)
+
+## 🎓 Training
+
+- **AI-Powered Quality Engineer Training, a1qa** (2026): completed all 3 stages, 90% on the final test
 
 ## 🚀 Featured projects
 
@@ -104,6 +110,12 @@ I learn by building: every course assignment becomes a small, tested, documented
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adilzhandev/adilzhandev/output/github-snake.svg" />
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/adilzhandev/adilzhandev/output/github-snake.svg" />
 </picture>
+
+## 📫 Contacts
+
+- [LinkedIn](https://www.linkedin.com/in/adilzhandev/)
+- [Telegram](https://t.me/adilzhankuandykov)
+- [0407adilzhankuandykov2007@gmail.com](mailto:0407adilzhankuandykov2007@gmail.com)
 
 ---
 
